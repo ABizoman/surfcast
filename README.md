@@ -1,4 +1,4 @@
-# surfcast
+# surf forecasting
 
 **Surf forecasting from offshore swell: real bathymetry + wave physics + machine learning, and a computer-vision pipeline that turns surf-cam footage into wave-height labels.**
 
