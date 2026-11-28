@@ -178,11 +178,8 @@ models/            trained GBT + CNN checkpoints
 
 ## 5. Limitations and next steps
 
-- **Labels are simulated.** The obvious next step is real reports (Surfline / local schools) or a real camera; the pipeline is built so that either drops in as a CSV.
-- **The renderer is not reality.** The CNN's 0.135 m is an upper bound; the new-camera experiment (2.11 m before fine-tuning) shows how much a domain gap can cost, and why the fine-tuning path exists.
 - **Bathymetry is ~450 m resolution.** It cannot see sandbars or the Oued Cherrat river-mouth bar, which control where waves actually break; the lineup depth is calibrated, not measured.
 - **1-D physics.** Straight-and-parallel contours, single representative wave; a spectral model (SWAN) would be the production upgrade.
-- **12-hourly inputs.** Fine for a demo; hourly data and tides are the next features to add.
 
 ## References
 
