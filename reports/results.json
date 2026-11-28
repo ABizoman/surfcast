@@ -1,0 +1,232 @@
+{
+  "data": {
+    "rows": 5840,
+    "spots": 8,
+    "train_rows": 3968,
+    "test_rows": 1440,
+    "period": [
+      "2025-11-01 00:00:00+00:00",
+      "2026-10-31 12:00:00+00:00"
+    ]
+  },
+  "observer_noise_floor_mae_ft": 1.4462962962962962,
+  "gbt_n_trees_selected": 185,
+  "models": {
+    "rule_of_thumb": {
+      "mae_ft": 0.9021571296296297,
+      "rmse_ft": 1.2940998264682617,
+      "bias_ft": -0.06334881481481477,
+      "within_1ft_pct": 69.23611111111111,
+      "r2": 0.8005958245090877,
+      "vs_hidden_truth": {
+        "mae_ft": 0.6926999614923813,
+        "rmse_ft": 1.0772756808976394,
+        "bias_ft": 0.17175443096975268,
+        "within_1ft_pct": 81.25,
+        "r2": 0.840487523283539
+      },
+      "fit_seconds": 0.0,
+      "skill_vs_generic_physics": -0.00452464992925572
+    },
+    "generic_physics": {
+      "mae_ft": 0.8980935706188641,
+      "rmse_ft": 1.3697338092232647,
+      "bias_ft": 0.5067881033782267,
+      "within_1ft_pct": 72.08333333333333,
+      "r2": 0.7766062382025087,
+      "vs_hidden_truth": {
+        "mae_ft": 0.7684540279272251,
+        "rmse_ft": 1.3101771866798,
+        "bias_ft": 0.7418913491627941,
+        "within_1ft_pct": 82.98611111111111,
+        "r2": 0.7640603056018577
+      },
+      "fit_seconds": 0.0,
+      "skill_vs_generic_physics": 0.0
+    },
+    "linear": {
+      "mae_ft": 0.8318384134094156,
+      "rmse_ft": 1.1000100385718328,
+      "bias_ft": -0.15341304566798492,
+      "within_1ft_pct": 69.65277777777777,
+      "r2": 0.855923885686011,
+      "vs_hidden_truth": {
+        "mae_ft": 0.5860142971316216,
+        "rmse_ft": 0.7261817359996238,
+        "bias_ft": 0.08169020011658251,
+        "within_1ft_pct": 81.52777777777777,
+        "r2": 0.927517762692892
+      },
+      "fit_seconds": 0.04,
+      "skill_vs_generic_physics": 0.07377311159659339
+    },
+    "gbt": {
+      "mae_ft": 0.5998123447873711,
+      "rmse_ft": 0.8193813077510941,
+      "bias_ft": -0.0927436060824163,
+      "within_1ft_pct": 82.36111111111111,
+      "r2": 0.9200587757650756,
+      "vs_hidden_truth": {
+        "mae_ft": 0.23824535743877864,
+        "rmse_ft": 0.29935584063278187,
+        "bias_ft": 0.14235963970215113,
+        "within_1ft_pct": 99.93055555555556,
+        "r2": 0.9876826744998786
+      },
+      "fit_seconds": 3.7,
+      "skill_vs_generic_physics": 0.3321271141334988
+    },
+    "mlp": {
+      "mae_ft": 0.5766674038988572,
+      "rmse_ft": 0.7885956089612992,
+      "bias_ft": -0.027893466143696383,
+      "within_1ft_pct": 83.33333333333334,
+      "r2": 0.925953011702494,
+      "vs_hidden_truth": {
+        "mae_ft": 0.22505796533099925,
+        "rmse_ft": 0.2796214879074065,
+        "bias_ft": 0.20720977964087103,
+        "within_1ft_pct": 100.0,
+        "r2": 0.989253129117625
+      },
+      "fit_seconds": 3.5,
+      "skill_vs_generic_physics": 0.3578983050713931
+    }
+  },
+  "leave_one_spot_out": [
+    {
+      "spot": "Mohammedia E",
+      "generic_physics": 1.136234919177903,
+      "gbt_unseen_spot": 0.5958768039827956
+    },
+    {
+      "spot": "Mansouria",
+      "generic_physics": 1.1175785380811747,
+      "gbt_unseen_spot": 0.6529368069812537
+    },
+    {
+      "spot": "Bouznika",
+      "generic_physics": 1.16903327368808,
+      "gbt_unseen_spot": 0.6076452840297868
+    },
+    {
+      "spot": "Bouznika N",
+      "generic_physics": 1.2655254731468233,
+      "gbt_unseen_spot": 0.6139822255924846
+    },
+    {
+      "spot": "Oued Cherrat",
+      "generic_physics": 1.199188124604824,
+      "gbt_unseen_spot": 0.612559896348158
+    },
+    {
+      "spot": "Cherrat N",
+      "generic_physics": 1.0280573161925606,
+      "gbt_unseen_spot": 0.6598754556303578
+    },
+    {
+      "spot": "Skhirat S",
+      "generic_physics": 1.1704458660097876,
+      "gbt_unseen_spot": 0.6282973376846359
+    },
+    {
+      "spot": "Skhirat",
+      "generic_physics": 1.114460511436695,
+      "gbt_unseen_spot": 0.6263373801585588
+    }
+  ],
+  "permutation_importance_ft": {
+    "hs_m": 2.0807,
+    "period_s": 0.3087,
+    "onshore_wind_ms": 0.0331,
+    "dist_10m_km": 0.0141,
+    "swell_angle_deg": 0.0135,
+    "curvature": 0.007,
+    "dist_20m_km": 0.0015,
+    "slope_0_10": 0.0012,
+    "wind_ms": -0.0002
+  },
+  "spots": [
+    {
+      "spot": "Mohammedia E",
+      "lat": 33.735,
+      "lon": -7.3387,
+      "dist_10m_km": 1.05,
+      "dist_20m_km": 2.0,
+      "slope_0_10": 0.0095,
+      "curvature": -1.8672,
+      "bearing_deg": 315.3877
+    },
+    {
+      "spot": "Mansouria",
+      "lat": 33.76,
+      "lon": -7.3063,
+      "dist_10m_km": 0.75,
+      "dist_20m_km": 1.65,
+      "slope_0_10": 0.0133,
+      "curvature": -2.9733,
+      "bearing_deg": 319.3538
+    },
+    {
+      "spot": "Bouznika",
+      "lat": 33.795,
+      "lon": -7.2515,
+      "dist_10m_km": 0.95,
+      "dist_20m_km": 2.0,
+      "slope_0_10": 0.0105,
+      "curvature": -2.174,
+      "bearing_deg": 324.975
+    },
+    {
+      "spot": "Bouznika N",
+      "lat": 33.81,
+      "lon": -7.2024,
+      "dist_10m_km": 1.25,
+      "dist_20m_km": 2.6,
+      "slope_0_10": 0.008,
+      "curvature": -1.8323,
+      "bearing_deg": 345.0902
+    },
+    {
+      "spot": "Oued Cherrat",
+      "lat": 33.825,
+      "lon": -7.1674,
+      "dist_10m_km": 1.25,
+      "dist_20m_km": 2.75,
+      "slope_0_10": 0.008,
+      "curvature": -0.6189,
+      "bearing_deg": 335.9599
+    },
+    {
+      "spot": "Cherrat N",
+      "lat": 33.845,
+      "lon": -7.1225,
+      "dist_10m_km": 0.8,
+      "dist_20m_km": 1.95,
+      "slope_0_10": 0.0125,
+      "curvature": -2.6113,
+      "bearing_deg": 324.7856
+    },
+    {
+      "spot": "Skhirat S",
+      "lat": 33.87,
+      "lon": -7.0824,
+      "dist_10m_km": 0.85,
+      "dist_20m_km": 1.65,
+      "slope_0_10": 0.0118,
+      "curvature": -1.3962,
+      "bearing_deg": 326.7674
+    },
+    {
+      "spot": "Skhirat",
+      "lat": 33.895,
+      "lon": -7.0294,
+      "dist_10m_km": 1.05,
+      "dist_20m_km": 2.05,
+      "slope_0_10": 0.0095,
+      "curvature": -1.3692,
+      "bearing_deg": 323.4283
+    }
+  ],
+  "runtime_seconds": 35.6
+}

@@ -1,0 +1,16 @@
+# One file per fixed camera. Produce it with:  surfcast vision calibrate --gcps examples/gcps_example.csv
+spot: Bouznika
+camera:
+  height_m: 22.0         # above mean sea level
+  pitch_deg: 3.4
+  focal_px: 1150.0
+  width: 192             # the resolution the calibration refers to (frames are resized to this)
+  rows: 192
+  setback_m: 60.0
+transect_col: null       # image column of the cross-shore transect (null = centre)
+band: 5
+fps: 3.0
+window_s: 53.0           # seconds of video per estimate (~5 waves)
+hop_s: 30.0
+resize: [192, 192]
+calib: null              # filled from the CNN checkpoint when --cnn is given

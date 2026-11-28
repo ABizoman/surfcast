@@ -1,0 +1,14 @@
+# Overrides for surfcast.config.Config (every key is optional).  Use:  surfcast --config configs/default.yaml train
+breaker_index: 0.78        # McCowan: waves break when H = 0.78 h
+lineup_depth_m: 4.5        # outer edge of the surfable lineup -> caps Bouznika at ~12 ft
+observer_biases: [1.15, 0.90, 1.00]
+observer_noise: 0.18
+block_days: 10
+test_every: 4
+embargo_days: 2
+gbt:
+  max_iter: 400            # upper bound; the number of trees is picked by inner time-blocked validation
+  learning_rate: 0.05
+  max_leaf_nodes: 31
+  min_samples_leaf: 20
+  loss: absolute_error
